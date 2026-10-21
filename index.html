@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiksVud (Toxa) — Tabiiy Yog'och Mahsulotlari, Terassa & Eko-Arxitektura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="wood-header">
+    <div class="container nav-box">
+      <a href="#" class="brand-wood">
+        <i class="fa-solid fa-tree"></i>
+        <span>МИКСВУД<span class="sub-toxa">Toxa</span></span>
+      </a>
+
+      <nav class="nav">
+        <a href="#materials">Yog'och Turlari</a>
+        <a href="#calculator">Xarajat Kalkulyatori</a>
+        <a href="#projects">Tayyor Loyihalar</a>
+        <a href="#quality">Sifat Standarti</a>
+      </nav>
+
+      <a href="#calculator" class="btn btn-wood">Narxni Hisoblash</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="wood-hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <div class="badge-wood"><i class="fa-solid fa-certificate"></i> 100% Sertifikatlangan Shimoliy Yog'och</div>
+        <h1>Tabiat Nafasi Uyingizda: <br><span class="wood-gradient">Haqiqiy Yog'och Sehri</span></h1>
+        <p>
+          MiksVud — eman, qarag'ay, shamshod va termo-yog'ochdan premium terassa taxtalari, fasad qoplamalari, kottejlar va buyurtma mebellar ishlab chiqarish bo'yicha yetakchi korxona.
+        </p>
+        <div class="hero-actions">
+          <a href="#calculator" class="btn btn-wood btn-lg">Kalkulyatorda Hisoblash</a>
+          <a href="#materials" class="btn btn-outline-wood btn-lg">Materiallar Katalogi</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="wood-showcase-card">
+          <div class="wood-texture-preview"></div>
+          <div class="wood-meta">
+            <h4>Shimoliy Qizil Eman (Oak Timber)</h4>
+            <p>Namlik darajasi: 8% • 50 yil xizmat qilish kafolati</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Materials Grid -->
+  <section class="section" id="materials">
+    <div class="container">
+      <div class="section-title text-center">
+        <span class="wood-sub">Bizning Assortiment</span>
+        <h2>Premial Yog'och Turlari</h2>
+      </div>
+
+      <div class="materials-grid">
+        <div class="m-card">
+          <div class="m-img t-oak"></div>
+          <div class="m-info">
+            <h3>Qadimgi Eman (Dub)</h3>
+            <p>Maksimal mustahkamlik, hashamatli tekstura va tirnalishga mutlaq chidamlilik.</p>
+            <div class="price-tag">$85 / m² dan</div>
+          </div>
+        </div>
+
+        <div class="m-card">
+          <div class="m-img t-thermo"></div>
+          <div class="m-info">
+            <h3>Termo-Qarag'ay</h3>
+            <p>215°C haroratda ishlov berilgan, chirishga va namlikka 100% bardoshli terassa taxtasi.</p>
+            <div class="price-tag">$65 / m² dan</div>
+          </div>
+        </div>
+
+        <div class="m-card">
+          <div class="m-img t-larch"></div>
+          <div class="m-info">
+            <h3>Sibir Tilog'ochi (Listvennitsa)</h3>
+            <p>Suv tegishi bilan toshdek qotuvchi, ochiq basseyn va ayvonlar uchun ideal material.</p>
+            <div class="price-tag">$55 / m² dan</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calculator -->
+  <section class="section bg-sand" id="calculator">
+    <div class="container">
+      <div class="calc-panel">
+        <div class="text-center">
+          <span class="wood-sub">Aniq Hisob</span>
+          <h2>Material va O'rnatish Xarajatini Hisoblang</h2>
+          <p>Maydon o'lchamini va yog'och turini tanlang — biz bir zumda smetani tuzib beramiz.</p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="c-col">
+            <div class="form-group">
+              <label>Yog'och turi:</label>
+              <select id="selWoodType" class="wood-select">
+                <option value="85" selected>Qadimgi Eman ($85 / m²)</option>
+                <option value="65">Termo-Qarag'ay ($65 / m²)</option>
+                <option value="55">Sibir Tilog'ochi ($55 / m²)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Umumiy maydon (kvadrat metr): <strong id="lblArea">45 m²</strong></label>
+              <input type="range" id="rngArea" min="10" max="300" value="45" class="wood-slider">
+            </div>
+
+            <div class="form-group">
+              <label><input type="checkbox" id="chkInstall" checked> Professional o'rnatish va yog'lash xizmati (+$18 / m²)</label>
+            </div>
+          </div>
+
+          <div class="c-col">
+            <div class="result-card">
+              <small>Umumiy Hisoblangan Qiymat:</small>
+              <h3 id="resWoodCost">$4,635</h3>
+              <p>Yetkazib berish va o'lchash — BEPUL</p>
+              <button class="btn btn-wood btn-block" id="btnOrderWood">Buyurtmani Tasdiqlash</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="wood-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>МИКСВУД <span class="sub-toxa">Toxa</span></h3>
+        <p>Ekologik toza yog'och va zamonaviy arxitektura yechimlari.</p>
+        <small>© 2026 Toxa (qodirovtoirbektts-jpg). Barcha huquqlar himoyalangan.</small>
+      </div>
+      <div>
+        <h4>Mahsulotlar</h4>
+        <a href="#materials">Terassa taxtasi</a>
+        <a href="#materials">Fasad qoplamalari</a>
+        <a href="#calculator">Smeta hisoblash</a>
+      </div>
+      <div>
+        <h4>Bog'lanish</h4>
+        <p>Toshkent, Sergeli yog'och bozori, 12-blok</p>
+        <p>+998 71 210 55 66</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-wood" id="woodToast">Buyurtma qabul qilindi</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
