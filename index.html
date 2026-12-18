@@ -3,167 +3,169 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MiksVud (Toxa) — Tabiiy Yog'och Mahsulotlari, Terassa & Eko-Arxitektura</title>
+  <title>TAXTA (Toxa) — terassa taxtasi, yogʻoch va montaj</title>
+  <meta name="description" content="TAXTA — Toshkent viloyatidagi yogʻoch ombori. Terassa taxtasi, fasad qoplamasi va brus. Terassa kalkulyatori: taxta, lag, shurup va moy miqdori, soʻmda narx.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Header -->
-  <header class="wood-header">
-    <div class="container nav-box">
-      <a href="#" class="brand-wood">
-        <i class="fa-solid fa-tree"></i>
-        <span>МИКСВУД<span class="sub-toxa">Toxa</span></span>
-      </a>
-
-      <nav class="nav">
-        <a href="#materials">Yog'och Turlari</a>
-        <a href="#calculator">Xarajat Kalkulyatori</a>
-        <a href="#projects">Tayyor Loyihalar</a>
-        <a href="#quality">Sifat Standarti</a>
+  <header class="header">
+    <div class="container header-row">
+      <a href="#" class="logo">TAXTA<span class="logo-badge">Toxa</span></a>
+      <nav class="nav" id="nav">
+        <a href="#turlar">Yogʻoch turlari</a>
+        <a href="#hisob">Terassa kalkulyatori</a>
+        <a href="#ishlar">Ishlarimiz</a>
+        <a href="#ombor">Ombor</a>
       </nav>
-
-      <a href="#calculator" class="btn btn-wood">Narxni Hisoblash</a>
+      <a href="tel:+998951234455" class="header-phone"><i class="fa-solid fa-phone"></i> +998 95 123 44 55</a>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menyu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="wood-hero">
-    <div class="container hero-grid">
-      <div class="hero-left">
-        <div class="badge-wood"><i class="fa-solid fa-certificate"></i> 100% Sertifikatlangan Shimoliy Yog'och</div>
-        <h1>Tabiat Nafasi Uyingizda: <br><span class="wood-gradient">Haqiqiy Yog'och Sehri</span></h1>
-        <p>
-          MiksVud — eman, qarag'ay, shamshod va termo-yog'ochdan premium terassa taxtalari, fasad qoplamalari, kottejlar va buyurtma mebellar ishlab chiqarish bo'yicha yetakchi korxona.
-        </p>
+  <main>
+    <section class="hero">
+      <img src="img/terassa.jpg" alt="Yangi yotqizilgan yogʻoch terassa" class="hero-img" width="960" height="640">
+      <div class="container hero-text">
+        <h1>Terassa uchun quruq taxta — omborda, oʻlchab beramiz</h1>
+        <p>Quritilgan va antiseptik bilan ishlangan qaragʻay, termo-qaragʻay va lichinka. Kerakli miqdorni hisoblab, uchastkangizga olib boramiz, xohlasangiz yotqizib ham beramiz.</p>
         <div class="hero-actions">
-          <a href="#calculator" class="btn btn-wood btn-lg">Kalkulyatorda Hisoblash</a>
-          <a href="#materials" class="btn btn-outline-wood btn-lg">Materiallar Katalogi</a>
+          <a href="#hisob" class="btn btn-wood">Terassani hisoblash</a>
+          <a href="#turlar" class="btn btn-ghost">Narxlar</a>
         </div>
       </div>
+    </section>
 
-      <div class="hero-right">
-        <div class="wood-showcase-card">
-          <div class="wood-texture-preview"></div>
-          <div class="wood-meta">
-            <h4>Shimoliy Qizil Eman (Oak Timber)</h4>
-            <p>Namlik darajasi: 8% • 50 yil xizmat qilish kafolati</p>
+    <section class="section" id="turlar">
+      <div class="container">
+        <h2>Yogʻoch turlari</h2>
+        <p class="muted section-intro">Narx 1 m² terassa taxtasi uchun, qalinligi 28 mm. Namligi 12–16% — omborda namlik oʻlchagich bilan tekshirib koʻrsatamiz.</p>
+        <div class="woods" id="woods"></div>
+      </div>
+    </section>
+
+    <section class="section section-wood" id="hisob">
+      <div class="container calc-grid">
+        <form class="calc" id="calc">
+          <h2>Terassa kalkulyatori</h2>
+          <div class="row2">
+            <label class="field">Uzunligi, m<input type="number" name="len" min="1" max="30" step="0.1" value="6"></label>
+            <label class="field">Eni, m<input type="number" name="wid" min="1" max="20" step="0.1" value="4"></label>
           </div>
+          <label class="field">Yogʻoch
+            <select name="wood" id="woodSelect"></select>
+          </label>
+          <fieldset>
+            <legend>Montaj</legend>
+            <div class="seg">
+              <label><input type="radio" name="install" value="0" checked><span>Oʻzim yotqizaman</span></label>
+              <label><input type="radio" name="install" value="1"><span>Ustalaringiz yotqizsin</span></label>
+            </div>
+          </fieldset>
+          <label class="check"><input type="checkbox" name="oil" checked><span>Moy bilan qoplash (ikki qatlam)</span></label>
+        </form>
+
+        <aside class="bill" aria-live="polite">
+          <p class="bill-title">Hisob</p>
+          <ul class="bill-lines" id="billLines"></ul>
+          <div class="bill-total"><span>Jami</span><strong id="billTotal"></strong></div>
+          <p class="bill-note" id="billNote"></p>
+          <button class="btn btn-wood btn-block" id="sendBill">Hisobni yuborish</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="ishlar">
+      <div class="container">
+        <h2>Ishlarimiz</h2>
+        <div class="works">
+          <figure>
+            <img src="img/terassa.jpg" alt="Hovli terassasi" loading="lazy" width="960" height="640">
+            <figcaption><b>Hovli terassasi, 24 m²</b> · Zangiota · termo-qaragʻay, 3 kun</figcaption>
+          </figure>
+          <figure>
+            <img src="img/balkon.jpg" alt="Yogʻoch qoplamali uy fasadi va balkoni" loading="lazy" width="960" height="640">
+            <figcaption><b>Fasad va balkon</b> · Boʻstonliq · lichinka, 9 kun</figcaption>
+          </figure>
+          <figure>
+            <img src="img/maydon.jpg" alt="Togʻdagi yogʻoch tomosha maydoni" loading="lazy" width="960" height="640">
+            <figcaption><b>Dam olish maskanida maydon, 60 m²</b> · Chimyon · qaragʻay</figcaption>
+          </figure>
         </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="ombor">
+      <div class="container store-grid">
+        <div>
+          <h2>Ombor</h2>
+          <p>Taxtani rasmdan emas, qoʻlda tanlab oling. Omborda hammasi stellajlarda, turlari boʻyicha saralangan. Kesib berish bepul.</p>
+          <dl class="facts">
+            <div><dt>Manzil</dt><dd>Toshkent viloyati, Zangiota tumani, Toshkent halqa yoʻli boʻyida, «Eshonguzar» burilishidan keyin</dd></div>
+            <div><dt>Ish vaqti</dt><dd>Dushanba–shanba, 8:00–18:00</dd></div>
+            <div><dt>Yetkazish</dt><dd>Toshkent va viloyat — 250 000 soʻm, 30 m² dan ortiq buyurtmada bepul</dd></div>
+          </dl>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Qaysi yogʻochni tanlash kerak?</summary>
+            <p>Soyabon ostidagi terassaga oddiy qaragʻay yetadi. Ochiq quyosh va hovuz atrofiga — termo-qaragʻay yoki lichinka. Ular qimmatroq, lekin yorilmaydi va kam qiyshayadi.</p>
+          </details>
+          <details>
+            <summary>Terassa qancha xizmat qiladi?</summary>
+            <p>Har yili bahorda moy bilan yangilab tursangiz — qaragʻay 10–12 yil, termo-qaragʻay va lichinka 20 yildan ortiq. Moylanmagan yogʻoch 2–3 yilda kulrang tusga kiradi.</p>
+          </details>
+          <details>
+            <summary>Lag nima uchun kerak?</summary>
+            <p>Lag — taxta tagidagi brus. Taxtani yerdan koʻtarib, ostidan havo oʻtishini taʼminlaydi. Lagsiz yotqizilgan taxta bir yilda chiriy boshlaydi.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <a href="#" class="logo logo-light">TAXTA<span class="logo-badge">Toxa</span></a>
+      <div class="footer-links">
+        <a href="tel:+998951234455"><i class="fa-solid fa-phone"></i> +998 95 123 44 55</a>
+        <a href="https://t.me/" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i> Telegram</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a>
       </div>
     </div>
-  </section>
-
-  <!-- Materials Grid -->
-  <section class="section" id="materials">
-    <div class="container">
-      <div class="section-title text-center">
-        <span class="wood-sub">Bizning Assortiment</span>
-        <h2>Premial Yog'och Turlari</h2>
-      </div>
-
-      <div class="materials-grid">
-        <div class="m-card">
-          <div class="m-img t-oak"></div>
-          <div class="m-info">
-            <h3>Qadimgi Eman (Dub)</h3>
-            <p>Maksimal mustahkamlik, hashamatli tekstura va tirnalishga mutlaq chidamlilik.</p>
-            <div class="price-tag">$85 / m² dan</div>
-          </div>
-        </div>
-
-        <div class="m-card">
-          <div class="m-img t-thermo"></div>
-          <div class="m-info">
-            <h3>Termo-Qarag'ay</h3>
-            <p>215°C haroratda ishlov berilgan, chirishga va namlikka 100% bardoshli terassa taxtasi.</p>
-            <div class="price-tag">$65 / m² dan</div>
-          </div>
-        </div>
-
-        <div class="m-card">
-          <div class="m-img t-larch"></div>
-          <div class="m-info">
-            <h3>Sibir Tilog'ochi (Listvennitsa)</h3>
-            <p>Suv tegishi bilan toshdek qotuvchi, ochiq basseyn va ayvonlar uchun ideal material.</p>
-            <div class="price-tag">$55 / m² dan</div>
-          </div>
-        </div>
-      </div>
+    <div class="container footer-bottom">
+      <small>© 2026 TAXTA — oʻylab topilgan kompaniya, portfolio uchun UI namunasi. Muallif — Toxa. Narxlar va loyihalar namuna sifatida yozilgan.</small>
+      <small>Fotosuratlar: Wikimedia Commons, <a href="#" id="creditsOpen">mualliflar</a>.</small>
     </div>
-  </section>
-
-  <!-- Calculator -->
-  <section class="section bg-sand" id="calculator">
-    <div class="container">
-      <div class="calc-panel">
-        <div class="text-center">
-          <span class="wood-sub">Aniq Hisob</span>
-          <h2>Material va O'rnatish Xarajatini Hisoblang</h2>
-          <p>Maydon o'lchamini va yog'och turini tanlang — biz bir zumda smetani tuzib beramiz.</p>
-        </div>
-
-        <div class="calc-grid">
-          <div class="c-col">
-            <div class="form-group">
-              <label>Yog'och turi:</label>
-              <select id="selWoodType" class="wood-select">
-                <option value="85" selected>Qadimgi Eman ($85 / m²)</option>
-                <option value="65">Termo-Qarag'ay ($65 / m²)</option>
-                <option value="55">Sibir Tilog'ochi ($55 / m²)</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label>Umumiy maydon (kvadrat metr): <strong id="lblArea">45 m²</strong></label>
-              <input type="range" id="rngArea" min="10" max="300" value="45" class="wood-slider">
-            </div>
-
-            <div class="form-group">
-              <label><input type="checkbox" id="chkInstall" checked> Professional o'rnatish va yog'lash xizmati (+$18 / m²)</label>
-            </div>
-          </div>
-
-          <div class="c-col">
-            <div class="result-card">
-              <small>Umumiy Hisoblangan Qiymat:</small>
-              <h3 id="resWoodCost">$4,635</h3>
-              <p>Yetkazib berish va o'lchash — BEPUL</p>
-              <button class="btn btn-wood btn-block" id="btnOrderWood">Buyurtmani Tasdiqlash</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="wood-footer">
-    <div class="container footer-grid">
-      <div>
-        <h3>МИКСВУД <span class="sub-toxa">Toxa</span></h3>
-        <p>Ekologik toza yog'och va zamonaviy arxitektura yechimlari.</p>
-        <small>© 2026 Toxa (qodirovtoirbektts-jpg). Barcha huquqlar himoyalangan.</small>
-      </div>
-      <div>
-        <h4>Mahsulotlar</h4>
-        <a href="#materials">Terassa taxtasi</a>
-        <a href="#materials">Fasad qoplamalari</a>
-        <a href="#calculator">Smeta hisoblash</a>
-      </div>
-      <div>
-        <h4>Bog'lanish</h4>
-        <p>Toshkent, Sergeli yog'och bozori, 12-blok</p>
-        <p>+998 71 210 55 66</p>
-      </div>
+    <div class="container credits" id="credits" hidden>
+      <ul>
+        <li>Terassa — construirgeral, CC BY 3.0</li>
+        <li>Fasad — Lamiot, CC BY-SA 4.0</li>
+        <li>Tomosha maydoni — Junho Jung, CC BY-SA 3.0</li>
+      </ul>
     </div>
   </footer>
 
-  <div class="toast-wood" id="woodToast">Buyurtma qabul qilindi</div>
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h3 id="modalTitle">Hisobni yuborish</h3>
+        <button class="icon-btn" id="modalClose" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <p class="muted small" id="modalSummary"></p>
+      <form class="form" id="leadForm" novalidate>
+        <label>Ismingiz<input type="text" name="name" autocomplete="name"></label>
+        <label>Telefon raqamingiz<input type="tel" name="phone" autocomplete="tel" placeholder="+998"></label>
+        <p class="form-error" role="alert"></p>
+        <button class="btn btn-wood btn-block" type="submit">Yuborish</button>
+      </form>
+    </div>
+  </div>
 
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="app.js"></script>
 </body>
 </html>

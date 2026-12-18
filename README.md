@@ -1,58 +1,28 @@
-# MiksVud (Toxa) — Tabiiy Yog'och Mahsulotlari, Terassa & Eko-Arxitektura
+# TAXTA (Toxa)
 
-MiksVud (МиксВуд) — tabiiy eman, sibir tilog'ochi va termo-qarag'aydan tayyorlangan premium terassa taxtalari, fasad qoplamalari hamda eko-kottej qurilishi bo'yicha yetakchi ishlab chiqaruvchining rasmiy veb-sayti (UI).
+Terassa taxtasi va yogʻoch sotadigan ombor uchun sayt.
 
----
+TAXTA — oʻylab topilgan kompaniya, sayt portfolio uchun UI namunasi. Narxlar, manzil va loyihalar namuna sifatida yozilgan.
 
-## 📸 Veb-Sahifa Ko'rinishi (Skrinshot)
+Sayt: https://qodirovtoirbektts-jpg.github.io/toxa-mixwood/
 
-![MiksVud Veb-Sahifa Skrinshoti](./preview.png)
+![Sayt koʻrinishi](./preview.png)
 
----
+## Saytda nimalar bor
 
-## 🌟 Asosiy Imkoniyatlar va Funksiyalar
+- Toʻrtta yogʻoch turi: 1 m² narxi, xizmat muddati va qayerga mosligi. Rang namunalari CSS bilan chizilgan.
+- Terassa kalkulyatori: uzunlik va enini kiritsangiz, taxtalar soni (10% zaxira bilan), lag metri, shurup qutilari, moy litri, montaj va yetkazish narxi chiqadi.
+- Hisobni menejerga yuborish oynasi (ism va telefon tekshiriladi).
+- Bajarilgan ishlar, ombor maʼlumotlari va savol-javoblar.
 
-1. **Yog'och Materiallari Katalogi**:
-   - Qadimgi Eman (Dub), Termo-Qarag'ay va Tilog'och taxtalari tavsifi va narxlari.
-   - 8% namlik me'yori va 50 yillik kafolat.
+## Ishga tushirish
 
-2. **Interaktiv Smeta va Maydon Kalkulyatori**:
-   - Maydon o'lchami (10 m² dan 300 m² gacha) va professional o'rnatish xizmatlarini hisoblash.
+`index.html` faylini brauzerda oching.
 
-3. **Tabiiy Yog'och Estetikasi**:
-   - O'rmon yong'og'i va eman jigarrangi, *Playfair Display* va *Plus Jakarta Sans* shriflari.
+## Texnologiyalar
 
----
+HTML, CSS, oddiy JavaScript. Shriftlar — Bitter va Inter, ikonkalar — Font Awesome.
 
-## 🛠 Texnologiyalar Steki
+## Fotosuratlar
 
-- **HTML5**: Semantik zamonaviy bloklar.
-- **Vanilla CSS3**: Tabiiy iliq ranglar, moslashuvchan kartalar va interaktiv formalar.
-- **JavaScript (ES6+)**: Reaktiv smeta kalkulyatori va tezkor xabarnomalar.
-
----
-
-## 🚀 O'rnatish va Ishga Tushirish
-
-1. Omborni klonlang:
-   ```bash
-   git clone https://github.com/qodirovtoirbektts-jpg/toxa-mixwood.git
-   ```
-2. Papkaga kiring:
-   ```bash
-   cd toxa-mixwood
-   ```
-3. `index.html` faylini brauzeringizda oching.
-
----
-
-## 🔗 Jonli Havolalar
-
-- **GitHub Repozitoriyasi**: [https://github.com/qodirovtoirbektts-jpg/toxa-mixwood](https://github.com/qodirovtoirbektts-jpg/toxa-mixwood)
-- **Jonli Veb-Sahifa (GitHub Pages)**: [https://qodirovtoirbektts-jpg.github.io/toxa-mixwood/](https://qodirovtoirbektts-jpg.github.io/toxa-mixwood/)
-
----
-
-## 👤 Muallif
-
-- **Muallif**: Toxa ([qodirovtoirbektts-jpg](https://github.com/qodirovtoirbektts-jpg))
+Wikimedia Commons: terassa.jpg — construirgeral (CC BY 3.0), balkon.jpg — Lamiot (CC BY-SA 4.0), maydon.jpg — Junho Jung (CC BY-SA 3.0).
